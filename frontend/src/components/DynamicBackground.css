@@ -1,0 +1,34 @@
+/* Add a smooth transition to the body's background */
+body {
+    transition: background 0.7s ease-in-out;
+}
+
+/* Default background */
+body.weather-default {
+    background: linear-gradient(180deg, #60A5FA 0%, #A7C5EB 100%);
+}
+
+/* Background for Clear sky / Sunny */
+body.weather-clear {
+    background: linear-gradient(180deg, #4A90E2 0%, #87CEEB 100%);
+}
+
+/* Background for Clouds */
+body.weather-clouds {
+    background: linear-gradient(180deg, #7D97B3 0%, #B4C6D9 100%);
+}
+
+/* Background for Rain, Drizzle, Thunderstorm */
+body.weather-rain {
+    background: linear-gradient(180deg, #4A5568 0%, #718096 100%);
+}
+
+/* Background for Snow */
+body.weather-snow {
+    background: linear-gradient(180deg, #BEE3F8 0%, #EBF8FF 100%);
+}
+
+/* Background for Mist, Haze, Fog */
+body.weather-mist {
+    background: linear-gradient(180deg, #A0AEC0 0%, #CBD5E0 100%);
+}

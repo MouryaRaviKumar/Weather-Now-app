@@ -1,0 +1,18 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(180deg, #3B82F6 0%, #A7C5EB 100%);
+}
+
+body.dark-mode {
+    background: linear-gradient(180deg, #0F172A 0%, #1E293B 100%);
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}

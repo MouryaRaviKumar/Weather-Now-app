@@ -1,0 +1,19 @@
+
+.weather-display-area {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2rem;
+    margin-top: 1.5rem;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .weather-display-area {
+        flex-direction: column;
+    }
+    .mobile-card-padding {
+        padding: 1rem !important;
+    }
+}
